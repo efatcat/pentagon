@@ -235,17 +235,17 @@
     color: var(--bg);
   }
 
-  /* ===== НОВАЯ ВЕРСИЯ 13-bugofix — яркая манго-карточка ===== */
+  /* ===== ВЕРСИЯ 13 XMAS — праздничная зимняя карточка (теперь самая новая) ===== */
   .btn.hero {
     position: relative;
     border: none;
-    color: #2a1400;
-    background: linear-gradient(135deg, var(--mango-yellow), var(--mango-orange) 55%, var(--mango-coral));
+    color: #0a1a2f;
+    background: linear-gradient(135deg, #e8f4ff, #9fd0ff 45%, #4a90e2 80%, #2b5fa8);
     box-shadow:
-      0 12px 40px rgba(255, 140, 26, 0.45),
-      0 0 0 1px rgba(255, 210, 63, 0.35) inset,
-      0 0 60px rgba(255, 140, 26, 0.25);
-    animation: heroPulse 2.6s ease-in-out infinite, fadeUp 1.2s ease-out 0.4s both;
+      0 12px 40px rgba(74, 144, 226, 0.45),
+      0 0 0 1px rgba(232, 244, 255, 0.5) inset,
+      0 0 60px rgba(74, 144, 226, 0.25);
+    animation: heroPulse 2.8s ease-in-out infinite, fadeUp 1.2s ease-out 0.4s both;
     overflow: hidden;
   }
 
@@ -253,30 +253,30 @@
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(120deg, transparent 20%, rgba(255,255,255,0.35) 50%, transparent 80%);
+    background: linear-gradient(120deg, transparent 20%, rgba(255,255,255,0.55) 50%, transparent 80%);
     transform: translateX(-120%);
-    animation: heroShine 3.4s ease-in-out infinite;
+    animation: heroShine 3.8s ease-in-out infinite;
     pointer-events: none;
   }
 
   .btn.hero:hover,
   .btn.hero:focus {
     transform: translateY(-2px) scale(1.015);
-    color: #2a1400;
-    background: linear-gradient(135deg, #ffe066, var(--mango-orange) 55%, var(--mango-pink));
+    color: #0a1a2f;
+    background: linear-gradient(135deg, #f5fbff, #b8dcff 45%, #5a9ee8 80%, #3a6fb8);
     box-shadow:
-      0 18px 55px rgba(255, 140, 26, 0.65),
-      0 0 0 1px rgba(255, 210, 63, 0.55) inset,
-      0 0 80px rgba(255, 140, 26, 0.45);
+      0 18px 55px rgba(74, 144, 226, 0.65),
+      0 0 0 1px rgba(232, 244, 255, 0.7) inset,
+      0 0 80px rgba(74, 144, 226, 0.45);
   }
 
   .btn.hero .index {
-    color: rgba(42, 20, 0, 0.7);
+    color: rgba(10, 26, 47, 0.7);
   }
 
   .btn.hero:hover .index,
   .btn.hero:focus .index {
-    color: rgba(42, 20, 0, 0.85);
+    color: rgba(10, 26, 47, 0.85);
     opacity: 1;
   }
 
@@ -285,6 +285,70 @@
   }
 
   .btn.hero .badge.hotfix {
+    background: #0a1a2f;
+    color: #e8f4ff;
+    border-color: #0a1a2f;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    box-shadow: 0 0 14px rgba(10, 26, 47, 0.35);
+  }
+
+  .btn.hero:hover .badge.hotfix,
+  .btn.hero:focus .badge.hotfix {
+    background: #0a1a2f;
+    color: #ffffff;
+    border-color: #0a1a2f;
+  }
+
+  @keyframes heroPulse {
+    0%, 100% { box-shadow: 0 12px 40px rgba(74,144,226,.45), 0 0 0 1px rgba(232,244,255,.5) inset, 0 0 60px rgba(74,144,226,.25); }
+    50%      { box-shadow: 0 16px 50px rgba(74,144,226,.65), 0 0 0 1px rgba(232,244,255,.7) inset, 0 0 90px rgba(74,144,226,.45); }
+  }
+
+  @keyframes heroShine {
+    0%   { transform: translateX(-120%); }
+    55%  { transform: translateX(120%); }
+    100% { transform: translateX(120%); }
+  }
+
+  /* ===== ВЕРСИЯ 13 BUGFIX — манго-карточка (теперь обычная, но с бейджем New) ===== */
+  .btn.xmas {
+    position: relative;
+    border: none;
+    color: #2a1400;
+    background: linear-gradient(135deg, var(--mango-yellow), var(--mango-orange) 55%, var(--mango-coral));
+    box-shadow:
+      0 8px 28px rgba(255, 140, 26, 0.35),
+      0 0 0 1px rgba(255, 210, 63, 0.35) inset;
+    animation: fadeUp 1.2s ease-out 0.45s both;
+    overflow: hidden;
+  }
+
+  .btn.xmas:hover,
+  .btn.xmas:focus {
+    transform: translateY(-2px) scale(1.01);
+    color: #2a1400;
+    background: linear-gradient(135deg, #ffe066, var(--mango-orange) 55%, var(--mango-pink));
+    box-shadow:
+      0 14px 40px rgba(255, 140, 26, 0.55),
+      0 0 0 1px rgba(255, 210, 63, 0.55) inset;
+  }
+
+  .btn.xmas .index {
+    color: rgba(42, 20, 0, 0.7);
+  }
+
+  .btn.xmas:hover .index,
+  .btn.xmas:focus .index {
+    color: rgba(42, 20, 0, 0.85);
+    opacity: 1;
+  }
+
+  .btn.xmas .name {
+    font-weight: 700;
+  }
+
+  .btn.xmas .badge.xmas-badge {
     background: #2a1400;
     color: var(--mango-yellow);
     border-color: #2a1400;
@@ -293,22 +357,11 @@
     box-shadow: 0 0 14px rgba(42, 20, 0, 0.35);
   }
 
-  .btn.hero:hover .badge.hotfix,
-  .btn.hero:focus .badge.hotfix {
+  .btn.xmas:hover .badge.xmas-badge,
+  .btn.xmas:focus .badge.xmas-badge {
     background: #2a1400;
     color: #ffe066;
     border-color: #2a1400;
-  }
-
-  @keyframes heroPulse {
-    0%, 100% { box-shadow: 0 12px 40px rgba(255,140,26,.45), 0 0 0 1px rgba(255,210,63,.35) inset, 0 0 60px rgba(255,140,26,.25); }
-    50%      { box-shadow: 0 16px 50px rgba(255,140,26,.65), 0 0 0 1px rgba(255,210,63,.55) inset, 0 0 90px rgba(255,140,26,.45); }
-  }
-
-  @keyframes heroShine {
-    0%   { transform: translateX(-120%); }
-    55%  { transform: translateX(120%); }
-    100% { transform: translateX(120%); }
   }
 
   /* Подвал — студия */
@@ -501,12 +554,14 @@
   @media (max-width: 400px) {
     .btn .badge { display: none; }
     .btn.hero .badge.hotfix { display: inline-block; }
+    .btn.xmas .badge.xmas-badge { display: inline-block; }
     body { padding: 4rem 1rem 4rem; }
   }
 
   @media (prefers-reduced-motion: reduce) {
     .btn.hero,
-    .btn.hero::after {
+    .btn.hero::after,
+    .btn.xmas {
       animation: none !important;
     }
   }
@@ -540,10 +595,24 @@
 
     <!-- Версии игры: от новых к старым -->
     <nav class="menu" aria-label="Версии игры">
-      <!-- НОВЕЙШАЯ: 13 Bugofix — яркая манго-карточка -->
+      <!-- САМАЯ НОВАЯ: 13 Xmas — праздничная версия -->
+      <a
+        href="https://efatcat.github.io/pentagon/13-xmas"
+        class="btn hero"
+        target="_blank"
+        rel="noopener"
+      >
+        <span class="label">
+          <span class="name" data-i18n="v13xmas">Pentagon 13 Xmas</span>
+          <span class="index">13-xmas</span>
+        </span>
+        <span class="badge hotfix" data-i18n="badge-new">New</span>
+      </a>
+
+      <!-- 13 Bugofix — манго-карточка -->
       <a
         href="https://efatcat.github.io/pentagon/13-bugofix"
-        class="btn hero"
+        class="btn xmas"
         target="_blank"
         rel="noopener"
       >
@@ -551,7 +620,7 @@
           <span class="name" data-i18n="v13bugofix">Pentagon 13 Bugofix</span>
           <span class="index">13-bugofix</span>
         </span>
-        <span class="badge hotfix" data-i18n="badge-new">New</span>
+        <span class="badge xmas-badge" data-i18n="badge-bugfix">Bugfix</span>
       </a>
 
       <!-- Обычная 13 -->
@@ -641,8 +710,10 @@
   <script>
     const translations = {
       ru: {
-        v13bugofix: 'Pentagon 13 Bugofix',
+        v13xmas: 'Pentagon 13 Xmas',
         'badge-new': 'New',
+        v13bugofix: 'Pentagon 13 Bugofix',
+        'badge-bugfix': 'Bugfix',
         v13: 'Pentagon 13',
         v13lite: 'Pentagon 13 Lite',
         v40: 'Pentagon 40 Test Drive',
@@ -653,8 +724,10 @@
         'mascot-close': 'Закрыть'
       },
       en: {
-        v13bugofix: 'Pentagon 13 Bugofix',
+        v13xmas: 'Pentagon 13 Xmas',
         'badge-new': 'New',
+        v13bugofix: 'Pentagon 13 Bugofix',
+        'badge-bugfix': 'Bugfix',
         v13: 'Pentagon 13',
         v13lite: 'Pentagon 13 Lite',
         v40: 'Pentagon 40 Test Drive',
